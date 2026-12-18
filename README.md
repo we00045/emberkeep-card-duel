@@ -1,5 +1,9 @@
 # Emberkeep — Duel of the Rising Tide
 
+[![make.fun bounty](https://make.fun/badge/best-card-game-20261218-0000.svg)](https://make.fun/bounty/best-card-game-20261218-0000)
+[![rank](https://make.fun/badge/best-card-game-20261218-0000/we00045/emberkeep-card-duel/rank.svg)](https://make.fun/bounty/best-card-game-20261218-0000)
+[![reward](https://make.fun/badge/best-card-game-20261218-0000/we00045/emberkeep-card-duel/reward.svg)](https://make.fun/bounty/best-card-game-20261218-0000)
+
 **72 cards · 3 rivals · 3 difficulties · a 4-phase tide that turns every round.**
 
 An original card duel for make.fun's *Make the best card game* bounty ($100, 50 places).
